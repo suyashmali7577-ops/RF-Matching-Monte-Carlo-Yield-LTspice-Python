@@ -3,7 +3,7 @@
 Yield analysis of the 100 MHz L-network that matches a 20 + j15 Ω load to 50 Ω. 10,000 random builds with component tolerances and real component losses.
 
 ## Python results
-![LTspice Monte Carlo](mc_ltspice..png)
+![LTspice Monte Carlo](ltspice_mc.png.png)
 
 ## LTspice Monte Carlo (100 random builds)
 ![LTspice Monte Carlo](mc_ltspice.png)
