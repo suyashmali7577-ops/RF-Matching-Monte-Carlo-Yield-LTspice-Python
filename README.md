@@ -6,7 +6,7 @@ Yield analysis of the 100 MHz L-network that matches a 20 + j15 Ω load to 50 Ω
 ![LTspice Monte Carlo](ltspice_mc.png.png)
 
 ## LTspice Monte Carlo (100 random builds)
-![LTspice Monte Carlo](mc_ltspice.png)
+![LTspice Monte Carlo](ltspice_mc.png.png)
 
 ## Setup
 - Cp = 39 pF (±5%), Ls = 15.1 nH (±10%), load R = 20 Ω and L = 23.87 nH (both ±10%)
